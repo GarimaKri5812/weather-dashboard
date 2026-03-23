@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="background-wave" aria-hidden="true"></div>
+
+  <main class="app">
+    <header>
+      <h1>Weather Dashboard</h1>
+      <p>Search any city and view a beautiful weather summary.</p>
+    </header>
+
+    <section class="search-panel">
+      <form id="searchForm">
+        <label for="cityInput">City</label>
+        <div class="search-row">
+          <input id="cityInput" type="text" placeholder="e.g., Delhi" required />
+          <button type="submit">Search</button>
+        </div>
+      </form>
+      <div class="recent-wrap">
+        <h2>Recent Cities</h2>
+        <div id="recentCities" class="recent-cities"></div>
+      </div>
+    </section>
+
+    <section id="weatherCard" class="weather-card hidden">
+      <div class="weather-top">
+        <h2 id="cityName">City Name</h2>
+        <p id="statusText">Condition</p>
+      </div>
+      <div class="weather-stats">
+        <article>
+          <h3>Temperature</h3>
+          <p id="tempValue">--</p>
+        </article>
+        <article>
+          <h3>Wind</h3>
+          <p id="windValue">--</p>
+        </article>
+        <article>
+          <h3>Humidity</h3>
+          <p id="humidityValue">--</p>
+        </article>
+      </div>
+      <p class="note">Data powered by Open-Meteo (no API key required).</p>
+    </section>
+
+    <p id="message" class="message"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
